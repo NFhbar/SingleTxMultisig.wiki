@@ -50,7 +50,7 @@ Merge with master and publish new package:
 
 `$ truffle publish`
 
-Eventually `.travis.yml` will do this in master, when the network bug in `truffle publish` is fixed.
+Eventually `.travis.yml` will do this in master, when the network [bug](https://github.com/trufflesuite/truffle/issues/354) in `truffle publish` is fixed.
 
 ### Update Docker
 In https://github.com/NFhbar/Docker-SingleTxMultisig update `ENV SINGLE_TX_VERSION` and push.
