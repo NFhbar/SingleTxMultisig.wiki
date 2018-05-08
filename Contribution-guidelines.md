@@ -19,6 +19,7 @@ Guidelines for coding style.
 ### Contracts
 #### C0 - Solidity style guide
 When in doubt always follow the official Solidity style guide: https://solidity.readthedocs.io/en/latest/style-guide.html
+
 Additional rules in: https://github.com/NFhbar/SingleTxMultisig/blob/master/.soliumrc.json
 
 ### Testing
