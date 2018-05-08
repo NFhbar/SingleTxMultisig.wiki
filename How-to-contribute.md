@@ -34,7 +34,7 @@ Open a PR into the develop branch.
 ### Build
 Travis will build the project and push the new image:develop to Docker. If everything is working properly then we can merge to master.
 
-## Master Branch
+## Master Branch (Admin only)
 ### Branch develop
 Branching off develop into new branch, delete the following files:
 `.dockerignore`
