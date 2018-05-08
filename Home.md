@@ -2,4 +2,4 @@
 
 ## Contents
 
-## [Contribution guidelines](https://github.com/NFhbar/SingleTxMultisig/wiki/Contribution-guidelines)
+### [Contribution guidelines](https://github.com/NFhbar/SingleTxMultisig/wiki/Contribution-guidelines)
