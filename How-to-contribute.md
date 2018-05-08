@@ -7,6 +7,7 @@ Fork project into your repositories.
 
 ### Checkout a working branch from develop branch
 Checkout a new branch from the develop branch with a descriptive name:
+
 `$ git checkout -b new_approve_function`
 
 ### Write code and tests
